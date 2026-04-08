@@ -1,0 +1,131 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffe6f0;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+#menu .logo {
+    font-weight: bold;
+    font-size: 1.5em;
+    color: white;
+    margin-right: 30px;}
+    
+    #menu .menu-links {
+    display: flex;
+    gap: 15px;
+}#menu .menu-links a {
+    padding: 8px 12px;
+    border-radius: 5px;
+    background-color: #ff66a3; 
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+#menu .menu-links a:hover {
+    background-color: #fff0f5;
+    color: #ff66a3;
+}
+section {max-width: 900px;
+    margin: 50px auto; 
+    padding: 40px;
+    background-color: #fff0f5; 
+    border-radius: 10px;
+    text-align: center;
+}h1, h2 {
+    color: #ff66a3;
+    margin-bottom: 20px;
+}p {
+    font-size: 1.1em;
+    line-height: 1.5;
+}
+button {
+ padding: 10px 20px;border-radius: 5px;
+border: none;
+ background-color: #ff99c8;
+    color: white;
+ font-weight: bold;
+ cursor: pointer;
+ margin-top: 10px;
+}button:hover {
+    background-color: #ff66a3;
+}#projeler {
+    display: flex;
+ flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}.proje {width: 200px;
+padding: 20px;
+background-color: #ffd6e8;   border-radius: 8px;
+text-align: center;
+font-weight: bold;
+}
+html {
+    scroll-behavior: smooth;
+}
+@media (max-width: 768px) {
+    #menu {
+flex-direction: column;}
+ #menu .menu-links {
+ flex-direction: column;
+ gap: 10px;
+ margin-top: 10px;
+    }.proje {
+        width: 80%;  margin: 0 auto;
+    }
+}body.koyu {
+ background-color: #33001a;
+    color: #fff;}
+
+body.koyu section {
+background-color: #660033;}
+
+body.koyu button {    background-color: #cc0066;
+}
+
+body.koyu button:hover {background-color: #ff3399;
+}
+body.koyu #menu { background-color: #cc0066;
+}
+
+body.koyu #menu .menu-links a { background-color: #cc0066;
+    color: white;}
+
+body.koyu #menu .menu-links a:hover {
+    background-color: #ff3399;
+    color: white;}
+
+.baslik-kutu {
+    display: flex;         
+    align-items: center;    
+    gap: 20px;               
+    justify-content: center;
+}
+
+
+.profil-foto {
+    width: 100px;            
+    height: 100px;          
+    border-radius: 50%;      
+    object-fit: cover;      
+    border: 3px solid #ff66a3; 
+}
+@media (max-width: 768px) {
+    .baslik-kutu {flex-direction: column;  gap: 10px;}
+}
+#temaButonu {
+display: block;
+margin: 120px auto 20px auto;}
+#menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #ff99c8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 0;
+    z-index: 1000;
+}
